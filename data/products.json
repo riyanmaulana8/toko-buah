@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Apel Fuji Premium",
+    "description": "Apel Fuji kualitas super impor dengan rasa manis madu alami yang renyah dan kandungan air yang melimpah.",
+    "price": 45000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-2",
+    "name": "Jeruk Sunkist Navel",
+    "description": "Jeruk Sunkist segar tanpa biji dengan bulir yang padat, berair, manis, dan beraroma sitrus segar yang kuat.",
+    "price": 38000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-3",
+    "name": "Strawberry Ichigo Premium",
+    "description": "Stroberi manis aromatik ukuran besar khas Jepang dengan tekstur lembut dan keseimbangan rasa manis-asam sempurna.",
+    "price": 75000,
+    "unit": "pack",
+    "imageUrl": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-4",
+    "name": "Alpukat Mentega Super",
+    "description": "Alpukat lokal mentega dengan daging super tebal, tekstur creamy layaknya mentega, matang sempurna siap konsumsi.",
+    "price": 42000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-5",
+    "name": "Mangga Harum Manis",
+    "description": "Mangga Harum Manis pilihan dengan rasa manis legit beraroma harum, berserat halus, matang pohon alami.",
+    "price": 35000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-6",
+    "name": "Anggur Shine Muscat",
+    "description": "Anggur hijau premium tanpa biji dengan ukuran ekstra besar, kulit renyah, tekstur daging kenyal manis harum muscat.",
+    "price": 95000,
+    "unit": "pack",
+    "imageUrl": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-7",
+    "name": "Manggis Ratu Tropis",
+    "description": "Manggis segar kualitas ekspor dengan kulit tipis, daging buah putih bersih bebas getah kuning, manis dan menyegarkan.",
+    "price": 39000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  },
+  {
+    "id": "prod-8",
+    "name": "Pir Golden Pear",
+    "description": "Pir Golden madu dengan kulit kuning bersih, sangat renyah, kandungan air super tinggi, manis menyegarkan di tenggorokan.",
+    "price": 48000,
+    "unit": "kg",
+    "imageUrl": "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&q=80&w=600",
+    "isAvailable": true
+  }
+]

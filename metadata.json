@@ -1,0 +1,6 @@
+{
+  "name": "Online Fruit Store",
+  "description": "A premium, minimalist fruit storefront with WhatsApp checkout and a secure admin inventory dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
